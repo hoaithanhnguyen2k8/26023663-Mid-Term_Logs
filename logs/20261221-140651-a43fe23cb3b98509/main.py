@@ -1,0 +1,14 @@
+def classifyNumber(n):
+  a=0
+  for i in range(1,int(n**0.5)+2):
+    if n % i == 0:
+        a+=i
+  if a == n:
+    return 0
+  elif a < n:
+    return -1
+  elif a > n:
+    return 1
+
+n = int(input())
+print(classifyNumber(n))

@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-m6_g869m\main.py", line 3
+    if n = 0
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-lnb1l_zn\main.py", line 3
+    if n = 0
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-5485_dvq\main.py", line 3
+    if n = 0
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-bm6od09c\main.py", line 3
+    if n = 0
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-bjtgccfv\main.py", line 3
+    if n = 0
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-vr200whr\main.py", line 3
+    if n = 0
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-3r8vqozg\main.py", line 3
+    if n = 0
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #8 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-vu2xvi3n\main.py", line 3
+    if n = 0
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

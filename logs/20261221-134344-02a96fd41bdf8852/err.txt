@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-u78_k3uh\main.py", line 2
+    a=x+10+0.4x
+             ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-sv9xp1rt\main.py", line 2
+    a=x+10+0.4x
+             ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ygm82y5t\main.py", line 2
+    a=x+10+0.4x
+             ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-8lvlzb5v\main.py", line 2
+    a=x+10+0.4x
+             ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-xjtlix81\main.py", line 2
+    a=x+10+0.4x
+             ^
+SyntaxError: invalid decimal literal

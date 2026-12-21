@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-6dfrpur3\main.py", line 13
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #2 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-mxo7nsr1\main.py", line 13
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #3 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-hf6x2tcy\main.py", line 13
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #4 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ff_uaw5n\main.py", line 13
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #5 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-vxa7w7cj\main.py", line 13
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #6 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-_9zz8lqp\main.py", line 13
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
+=== #7 ===
+  File "C:\Users\DELL\AppData\Local\Temp\py-run-ve15oi3f\main.py", line 13
+    break
+    ^^^^^
+SyntaxError: 'break' outside loop
